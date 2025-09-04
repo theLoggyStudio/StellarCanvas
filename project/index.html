@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StellarCanvas - Portfolio Créatif & Artistique</title>
+    <meta name="description" content="Portfolio créatif et artistique de StellarCanvas - Découvrez mes créations, projets et services artistiques uniques.">
+    <meta name="keywords" content="portfolio, créatif, artistique, design, art, créations">
+    <meta name="author" content="StellarCanvas">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="StellarCanvas - Portfolio Créatif & Artistique">
+    <meta property="og:description" content="Découvrez mes créations, projets et services artistiques uniques.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://stellarcanvas.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/vite.svg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Navigation principale">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo" aria-label="Retour à l'accueil">
+                StellarCanvas
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-label="Ouvrir le menu de navigation">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" role="menubar">
+                <li role="none"><a href="index.html" class="nav-link active" role="menuitem">Accueil</a></li>
+                <li role="none"><a href="gallery.html" class="nav-link" role="menuitem">Galerie</a></li>
+                <li role="none"><a href="contact.html" class="nav-link" role="menuitem">Contact</a></li>
+                <li role="none"><a href="alerts.html" class="nav-link" role="menuitem">Alertes</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" role="banner">
+            <div class="hero-content fade-in">
+                <div class="hero-text">
+                    <h1 class="hero-title">Créateur d'Univers Visuels</h1>
+                    <p class="hero-subtitle">Je transforme vos idées en expériences artistiques uniques qui captivent et inspirent.</p>
+                    <div class="hero-cta">
+                        <a href="gallery.html" class="btn btn-primary">Découvrir mes créations</a>
+                        <a href="contact.html" class="btn btn-outline">Démarrer un projet</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image">
+                        <img src="https://images.pexels.com/photos/3137078/pexels-photo-3137078.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Artwork créatif représentant l'univers artistique" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Services Créatifs</h2>
+                    <p class="section-subtitle">Des solutions artistiques adaptées à vos besoins</p>
+                </div>
+                
+                <div class="services-grid">
+                    <article class="service-card reveal-on-scroll">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Design Graphique</h3>
+                        <p class="service-description">Création d'identités visuelles percutantes et mémorables pour votre marque.</p>
+                    </article>
+
+                    <article class="service-card reveal-on-scroll">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                                <line x1="8" y1="21" x2="16" y2="21"/>
+                                <line x1="12" y1="17" x2="12" y2="21"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Art Digital</h3>
+                        <p class="service-description">Œuvres numériques originales et illustrations sur mesure pour tous supports.</p>
+                    </article>
+
+                    <article class="service-card reveal-on-scroll">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="13,2 3,14 12,14 11,22 21,10 12,10 13,2"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Expériences Visuelles</h3>
+                        <p class="service-description">Concepts immersifs et installations artistiques pour événements spéciaux.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Ce Qu'ils Disent</h2>
+                    <p class="section-subtitle">La satisfaction client au cœur de mon travail</p>
+                </div>
+                
+                <div class="testimonials-grid">
+                    <blockquote class="testimonial-card reveal-on-scroll">
+                        <div class="testimonial-content">
+                            <p>"Un travail exceptionnel qui a dépassé toutes mes attentes. StellarCanvas a su capturer parfaitement l'essence de ma marque."</p>
+                        </div>
+                        <footer class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Photo de Marie Dubois" loading="lazy">
+                            </div>
+                            <div class="author-info">
+                                <cite class="author-name">Marie Dubois</cite>
+                                <span class="author-role">Directrice Créative</span>
+                            </div>
+                        </footer>
+                    </blockquote>
+
+                    <blockquote class="testimonial-card reveal-on-scroll">
+                        <div class="testimonial-content">
+                            <p>"Une approche créative unique et un professionnalisme remarquable. Je recommande vivement ses services."</p>
+                        </div>
+                        <footer class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.pexels.com/photos/1040881/pexels-photo-1040881.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Photo de Thomas Laurent" loading="lazy">
+                            </div>
+                            <div class="author-info">
+                                <cite class="author-name">Thomas Laurent</cite>
+                                <span class="author-role">Entrepreneur</span>
+                            </div>
+                        </footer>
+                    </blockquote>
+
+                    <blockquote class="testimonial-card reveal-on-scroll">
+                        <div class="testimonial-content">
+                            <p>"Des créations qui parlent à l'âme. StellarCanvas transforme chaque projet en véritable œuvre d'art."</p>
+                        </div>
+                        <footer class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.pexels.com/photos/1181519/pexels-photo-1181519.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Photo d'Elena Rodriguez" loading="lazy">
+                            </div>
+                            <div class="author-info">
+                                <cite class="author-name">Elena Rodriguez</cite>
+                                <span class="author-role">Galeriste</span>
+                            </div>
+                        </footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Prêt à Créer Ensemble ?</h2>
+                    <p class="cta-subtitle">Transformons votre vision en réalité artistique</p>
+                    <a href="contact.html" class="btn btn-primary btn-large">Commencer un projet</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>StellarCanvas</h3>
+                    <p>Portfolio créatif et artistique</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Accueil</a>
+                    <a href="gallery.html">Galerie</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="alerts.html">Alertes</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 StellarCanvas. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
